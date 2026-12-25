@@ -3,7 +3,7 @@ name = "md2tree"
 version = "0.1.0"
 description = "Convert markdown to tree structure"
 authors = [
-    { name = "hy20191108", email = "zwwp9976@gmail.com" },
+    { name = "hy20191108" },
     { name = "take0x" },
 ]
 dependencies = []
